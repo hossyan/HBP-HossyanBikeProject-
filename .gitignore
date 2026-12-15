@@ -6,3 +6,4 @@
 .venv
 rl/tasks/logs/
 wandb/
+data/

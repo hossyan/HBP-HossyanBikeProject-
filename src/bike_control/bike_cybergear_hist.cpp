@@ -15,8 +15,8 @@
 // unsigned char buf[8];
 
 // // --- モーター基本設定 ---
-// #define FRONT_MOTOR_ID  0x7E
-// #define BACK_MOTOR_ID  0x7F
+// #define FRONT_MOTOR_ID  0x7F
+// #define BACK_MOTOR_ID  0x7E
 // #define MASTER_ID 0x00
 
 // // --- CyberGear 通信モード (拡張ID上位5bit) ---

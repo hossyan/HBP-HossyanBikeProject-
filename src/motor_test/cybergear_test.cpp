@@ -12,8 +12,8 @@
 // unsigned char buf[8];
 
 // // --- モーター基本設定 ---
-// #define MOTOR1_ID  0x7F
-// #define MOTOR2_ID  0x7E
+// #define MOTOR1_ID  0x7E
+// #define MOTOR2_ID  0x7F
 // #define MASTER_ID 0x00
 
 // // --- CyberGear 通信モード (拡張ID上位5bit) ---
